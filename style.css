@@ -1,0 +1,278 @@
+/* ===========================
+   BEADS BY OH - style.css
+   Brand colours: nude, brown, white
+   =========================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Jost:wght@300;400;500&display=swap');
+
+/* --- CSS Variables --- */
+:root {
+    --nude: #e8d5c0;
+    --light-nude: #f5ede4;
+    --brown: #7a5c3e;
+    --dark-brown: #4a3728;
+    --white: #ffffff;
+    --text: #3a2e25;
+    --light-text: #8a7060;
+}
+
+/* --- Reset --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* --- Body --- */
+body {
+    font-family: 'Jost', sans-serif;
+    background-color: var(--light-nude);
+    color: var(--text);
+    font-weight: 300;
+}
+
+/* --- Header --- */
+header {
+    background-color: var(--dark-brown);
+    color: var(--white);
+    text-align: center;
+    padding: 30px 20px 15px;
+    letter-spacing: 4px;
+}
+
+header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.8rem;
+    font-weight: 600;
+    color: var(--nude);
+}
+
+header p {
+    font-size: 0.85rem;
+    letter-spacing: 3px;
+    color: var(--light-text);
+    margin-top: 5px;
+    text-transform: uppercase;
+}
+
+/* --- Navigation --- */
+nav {
+    background-color: var(--brown);
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 14px 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: var(--white);
+    text-decoration: none;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    padding: 6px 16px;
+    border-radius: 2px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav a:hover {
+    background-color: var(--nude);
+    color: var(--dark-brown);
+}
+
+nav a:visited {
+    color: var(--light-nude);
+}
+
+nav a:active {
+    background-color: var(--dark-brown);
+    color: var(--nude);
+}
+
+/* --- Main Content Area --- */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 50px 30px;
+}
+
+/* --- Page Titles --- */
+h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.2rem;
+    font-weight: 600;
+    color: var(--dark-brown);
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    font-style: italic;
+    color: var(--brown);
+    margin-bottom: 10px;
+}
+
+h3 {
+    font-size: 1rem;
+    font-weight: 300;
+    color: var(--light-text);
+    letter-spacing: 1px;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.8;
+    font-size: 1rem;
+    margin-bottom: 15px;
+}
+
+/* --- Images --- */
+img {
+    max-width: 100%;
+    border-radius: 4px;
+    display: block;
+}
+
+/* --- Hero Banner (index page) --- */
+.hero {
+    text-align: center;
+    padding: 40px 0 20px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    letter-spacing: 6px;
+    color: var(--dark-brown);
+}
+
+.hero img {
+    width: 100%;
+    max-width: 900px;
+    margin: 25px auto;
+    box-shadow: 0 4px 20px rgba(74, 55, 40, 0.15);
+}
+
+/* --- Gallery Grid --- */
+.gallery-section {
+    margin-bottom: 50px;
+}
+
+.gallery-section h1 {
+    text-align: center;
+    border-bottom: 1px solid var(--nude);
+    padding-bottom: 10px;
+    margin-bottom: 8px;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.gallery-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    justify-content: center;
+}
+
+.gallery-grid img {
+    width: 280px;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 4px;
+    box-shadow: 0 2px 10px rgba(74, 55, 40, 0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+    box-shadow: 0 6px 20px rgba(74, 55, 40, 0.2);
+}
+
+/* --- Contact Section --- */
+.contact-section {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.contact-section h1 {
+    font-size: 1.8rem;
+    margin-bottom: 30px;
+}
+
+.contact-section img {
+    margin: 0 auto;
+    max-width: 600px;
+    box-shadow: 0 4px 15px rgba(74, 55, 40, 0.1);
+}
+
+/* --- Products & Services --- */
+.products-section {
+    padding: 20px 0;
+}
+
+.products-section h1 {
+    margin-bottom: 30px;
+    border-bottom: 2px solid var(--nude);
+    padding-bottom: 10px;
+}
+
+.video-container {
+    margin: 20px 0 40px;
+    background-color: var(--white);
+    border-radius: 8px;
+    padding: 25px;
+    box-shadow: 0 2px 10px rgba(74, 55, 40, 0.08);
+}
+
+.video-container h2 {
+    margin-bottom: 15px;
+}
+
+.video-container iframe {
+    border-radius: 4px;
+    display: block;
+}
+
+/* --- Sitemap Page --- */
+.sitemap-section {
+    text-align: center;
+}
+
+.sitemap-section h1 {
+    margin-bottom: 30px;
+}
+
+.sitemap-section img {
+    margin: 0 auto;
+    max-width: 800px;
+    box-shadow: 0 4px 15px rgba(74, 55, 40, 0.1);
+}
+
+/* --- Footer --- */
+footer {
+    background-color: var(--dark-brown);
+    color: var(--nude);
+    text-align: center;
+    padding: 25px 20px;
+    font-size: 0.85rem;
+    letter-spacing: 2px;
+    margin-top: 60px;
+}
+
+footer p {
+    margin-bottom: 0;
+    color: var(--nude);
+}
+
+/* --- Divider --- */
+.divider {
+    border: none;
+    border-top: 1px solid var(--nude);
+    margin: 40px 0;
+}
